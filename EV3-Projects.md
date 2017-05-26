@@ -1,4 +1,4 @@
-## Three wheel bots
+## Tribots
 
 ## Humanoids
 
