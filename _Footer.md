@@ -1,1 +1,1 @@
-Arqetype - 2017 - [wiki](https://github.com/arqetype/Lejos/wiki) - [progress](https://github.com/arqetype/Lejos/projects/1)
+Arqetype - 2017 - [wiki](https://github.com/arqetype/Lejos/wiki) - [progress](https://github.com/arqetype/Lejos/projects/1?fullscreen=true)
