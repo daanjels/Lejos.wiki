@@ -1,3 +1,7 @@
-## Welcome to the Lejos EV3 wiki!
+## Three wheel bots
 
-[Computer setup](https://github.com/arqetype/Lejos/wiki/Computer-Setup)
+## Humanoids
+
+## Animal
+
+## Machine
