@@ -14,7 +14,7 @@ It is important to remember where you put the leJOS software. I stored it in the
 Simply go to Eclipse Market, look for Lejos and select the correct plugin. Eclipse will install it for you.
 Once that is done you need to set the path to your leJOS software package. You can check to see if everything is setup correctly by starting the EV3 command tool. If the path is set, it will start up fine.
 
-## Install leJOS EV3 on you EV3 brick
+## Install leJOS on you EV3 brick
 You need an SD card to install the leJOS package on your EV3 brick. Make sure it is 1GB minimum and 32GB maximum. And follow these steps:
 1 format the card as FAT32
 2 write the sd500.img onto the disk (the sd500.img comes with the leJOS package)
