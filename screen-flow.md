@@ -1,0 +1,2 @@
+### objective
+Create a helper method that takes a string and flows it onto the EV3 display. Break lines on spaces, dashes and new-line characters. Words longer than the display width should wrap to the next line. Of text is longer than the available space on the display, the overflow should be scrollable.
