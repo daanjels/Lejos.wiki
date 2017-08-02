@@ -27,7 +27,7 @@ _Note:_ the idea to adapt the font size when the text is very long, is not an op
 3. Removing the space when splitting
 4. Keep the dash when splitting
 
-** Put the result on the screen**
+**Put the result on the screen**
 1. Draw the result line by line
 2. If the result is more than 8 lines, add a scroll-down arrow
 3. Wait for the user to press the down arrow, then show the next line 
