@@ -4,4 +4,4 @@
 
 [Projects overview](https://github.com/arqetype/Lejos/wiki/EV3-Projects)
 
-[Piloting experiments](https://github.com/arqetype/Lejos/wiki/Pilot-experiments)
+[Pilot experiments](https://github.com/arqetype/Lejos/wiki/Pilot-experiments)
