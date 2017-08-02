@@ -18,4 +18,4 @@ But not quite there yet. The robot was moving _too fast_ which resulted in shaky
 
 ### Inverted motors
 
-Looking further into the methods I even discovered that it is possible to invert the direction of the motors! So it should be possible to work with the original opposite-wheels robot, which looked nice and simple. I will try that and use it to create some simple piloting projects.
+Looking further into the methods I even discovered that it is possible to invert the direction of the motors! So it should be possible to work with the original opposite-wheels robot, which looked nice and simple. I will try that and use it to create a simple piloting [project](Chassis-experiment).
