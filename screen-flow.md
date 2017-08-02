@@ -26,6 +26,7 @@ _Note:_ the idea to adapt the font size when the text is very long, is not an op
 2. Look for spaces or dashes, starting from the 18th character
 3. Removing the space when splitting
 4. Keep the dash when splitting
+
 ** Put the result on the screen**
 1. Draw the result line by line
 2. If the result is more than 8 lines, add a scroll-down arrow
