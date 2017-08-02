@@ -31,3 +31,5 @@ _Note:_ the idea to adapt the font size when the text is very long, is not an op
 1. Draw the result line by line
 2. If the result is more than 8 lines, add a scroll-down arrow
 3. Wait for the user to press the down arrow, then show the next line 
+
+The code is [here](https://github.com/arqetype/Lejos/blob/master/EV3-project/src/myEV3/Screen.java).
