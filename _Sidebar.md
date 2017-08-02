@@ -15,3 +15,5 @@ Humanoids
 
 Machine
 ... to come
+
+- [Setting up leJOS](Setting-up-leJOS)
