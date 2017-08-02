@@ -1,15 +1,17 @@
-### Helper classes/methods
+[Home](home)
 
-[Flow](screen-flow) text on the screen
+Helper
 
-### Trackbots
+- [`Screen.Flow`](screen-flow)
+
+Pilot
 
 - [First learnings](Pilot---First-learnings)
 - [Chassis basics](Chassis-experiment)
 - [Routeplanner](Routeplanner)
 
-### Humanoids
+Humanoids
 ... to come
 
-### Machine
+Machine
 ... to come
