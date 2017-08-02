@@ -2,9 +2,9 @@ Using the wheel, chassis and pilot classes from leJOS I started experimenting. I
 
 ### Ev3rStorm
 
-At first I used the _Ev3rStorm_ robot and the results were promising. Although it didn't quite turn the right angles. I presumed it was due to the fact that it has legs that move separately, so when it turns on its axis, the wheels don't stick to the right position relative to the robot. So every turn of the Ev3rStorm would be slightly off.
+At first I used the _Ev3rStorm_ robot and the results were promising. Although it didn't quite turn the right angles. I presumed it was due to the fact that it has legs that move separately, so when it turns on its axis, the wheels don't stick to the correct position relative to the robot. So every turn of the Ev3rStorm would be slightly off.
 
-I decided to build another very simple robot, with a third loose support wheel. It tried the same classes to check out its movements. I adjusted the wheel diameter and axis width settings of course. But it turned out that the turns were worse than with the Ev3rStorm. I tried adjusting the wheel and axis values, hoping I could get it working correctly. But I soon realized that the support wheel at the back interfered with the rotations. So it was impossible to get the values right.
+I decided to build another very simple robot, with a third support wheel. I tried the same classes to check out its movements. I adjusted the wheel diameter and axis width settings of course. But it turned out that the turns were worse than with the Ev3rStorm. I tried adjusting the wheel and axis values, hoping I could get it working correctly. But I soon realized that the support wheel at the back interfered with the rotations. So it was impossible to get the values right.
 
 ### Track3rBot
 
@@ -12,9 +12,9 @@ Then I decided to build a robot with tracks. Since they really are the only whee
 
 ### Trac3rbot
 
-So I decided to build a robot with tracks with the motors at _opposite_ sides: the right motor at the front, the left motor at the back . That way I can eliminate the pull of the wheels to one side, as the center of the robot is now also the center of the powers wheels. When I tried this one however, it didn't work as the wheels were moving in _opposite_ directions. So instead of going ahead, it started spinning on the spot and vice versa. So back to building another robot with opposite motors, but this time oriented correctly. It makes for an ugly robot, I have to admit. But the result was somewhat better.
+So I decided to build a robot with tracks with the motors at _opposite_ sides: the right motor at the front, the left motor at the back . That way I can eliminate the pull of the wheels to one side, as the center of the robot is now also the center of the powered wheels. When I tried this one however, it didn't work as the wheels were moving in _opposite_ directions. So instead of going ahead, it started spinning on the spot and vice versa. So back to building another robot with opposite motors, but this time oriented correctly. It makes for an ugly robot, I have to admit. But the result was somewhat better.
 
-But yet not quite there. The robot was moving _too fast_ which resulted in shaky turns. I first tried setting a different speed to the motors, but that didn't work. After looking a bit further I figured out that the MovePilot class had methods to set the speed of travel and rotation. It even allows to set up an acceleration as well. Doing that resulted in smooth moves of this robot.
+But not quite there yet. The robot was moving _too fast_ which resulted in shaky turns. I first tried setting a different speed to the motors, but that didn't help a lot. After looking a bit further I figured out that the MovePilot class had methods to set the speed of travel and rotation. It even allows to set up an acceleration as well. Doing that resulted in smooth moves of this robot.
 
 ### Inverted motors
 
