@@ -7,27 +7,27 @@ LeJos provides classes that make it easy to steer a robot with wheels. The _whee
 ### Chassis
 Once these parameters are known, the _chassis_ can be used to move your robot.
 These are the available moves:
-- _travel_: move forward a given distance
-- _rotate_: turn on the spot to a given angle
-- _arc_: move along an arc with a given radius and angle
+- `travel`: move forward a given distance
+- `rotate`: turn on the spot to a given angle
+- `arc`: move along an arc with a given radius and angle
 
 There are a number of options as well:
-- _setSpeed_: define the speed when traveling (in cm per second)
-- _setAccleration_: define the acceleration when traveling (in cm per second per second)
-- _setAngularSpeed_: define the speed when rotating
-- _setAngularAcceleration_: define the acceleration when rotating
+- `setSpeed`: define the speed when traveling (in cm per second)
+- `setAccleration`: define the acceleration when traveling (in cm per second per second)
+- `setAngularSpeed`: define the speed when rotating
+- `setAngularAcceleration`: define the acceleration when rotating
 
 Note: the **arc** move uses both travel and rotation so the lowest speed and acceleration will be used.
 
 ## Experiment
 ### Usecase
 A simple set of instructions can show the possibilities of the leJos chassis class and its methods:
-1. move forward 50 cm (_travel_)
-2. turn right (_rotate_)
-3. move forward 50 cm (_travel_)
-4. turn right (_rotate_)
-5. move along an arc with a radius of 50 cm and an angle of 90 degrees (_arc_)
-6. turn right: assume the starting position (_rotate_)
+1. move forward 50 cm (`travel`)
+2. turn right (`rotate`)
+3. move forward 50 cm (`travel`)
+4. turn right (`rotate`)
+5. move along an arc with a radius of 50 cm and an angle of 90 degrees (`arc`)
+6. turn right: assume the starting position (`rotate`)
 
 ### Speed settings
 It is good practice to change the speed and acceleration for the chassis. Using a lower speed will increase the accuracy of your robot. But things could take some time. So having the robot accelerate to the preferred speed, allows for higher speeds. This is certainly the case for traveling. If a robot moves straight ahead over a longer distance high speeds are still accurate, if an acceleration is used.
@@ -41,11 +41,11 @@ The lower the acceleration, the longer it takes to pick up speed. But lower valu
 Accuracy is quite good. But repeated experiments show that my _Trac3rbot_ is not entirely reliable. The tracks provide some friction which makes the moves not as accurate as I would like. A good idea is to repeat this experiment with another robot, using two powered wheels and a support wheel at the back. I've seen that the education set provides a nice turning wheel. The good news is that it is sold separately! So once I get myself one, I will repeat this experiment.
 
 **Recommended values for speed:**
-- travel: between 10 and 20
-- rotate: between 30 and 60
-- arc: between 5 and 10
+- `travel`: between 10 and 20
+- `rotate`: between 30 and 60
+- `arc`: between 5 and 10
 
 **Recommended values for acceleration:**
-- travel: between 5 and 15
-- rotate: between 5 and 10
-- arc: between 2 and 5
+- `travel`: between 5 and 15
+- `rotate`: between 5 and 10
+- `arc`: between 2 and 5
