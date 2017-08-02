@@ -6,6 +6,7 @@ Basically the method should apply a simple word wrap, no hyphenation required.
 - wrap lines on spaces
 - wrap lines on dashes
 - wrap lines on new-line characters
+
 Words longer than the display width should wrap to the next line.
 If text is longer than the available space on the display, the overflow should be scrollable.
 
@@ -16,6 +17,13 @@ Screen parameters
 Text options
 - 8 lines of 18 characters
 - 3 font sizes: small, default, large
-note: the idea to adapt the font size when the text is very long, is not an option as the small text is really very small. Better to make the text scrollable
+
+_Note:_ the idea to adapt the font size when the text is very long, is not an option as the small text is really very small. Better to make the text scrollable
 
 ### Solution
+1 Take a string, divide it into lines (using the \n character)
+2 Look for spaces or dashes, starting from the 18th character
+3 Removing the space when splitting
+4 Keep the dash when splitting
+5 Put the result on the screen
+6 If the result is more than 8 lines, add a scroll option
