@@ -44,6 +44,7 @@ Accuracy is quite good. But repeated experiments show that my _Trac3rbot_ is not
 - travel: between 10 and 20
 - rotate: between 30 and 60
 - arc: between 5 and 10
+
 **Recommended values for acceleration:**
 - travel: between 5 and 15
 - rotate: between 5 and 10
