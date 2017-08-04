@@ -8,6 +8,7 @@ Pilot
 
 - [First learnings](Pilot---First-learnings)
 - [Chassis basics](Chassis-experiment)
+- [Arcs and reading the pose](Arc-pose-experiment)
 - [Routeplanner](Routeplanner)
 
 Humanoids
