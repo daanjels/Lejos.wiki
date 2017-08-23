@@ -14,6 +14,7 @@ If text is longer than the available space on the display, the overflow should b
 Screen parameters
 - screen width: 178 pixels
 - screen depth: 128 pixels
+
 Text options
 - 8 lines of 18 characters
 - 3 font sizes: small, default, large
