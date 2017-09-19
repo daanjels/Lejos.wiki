@@ -30,20 +30,20 @@ A simple set of instructions can show the possibilities of the leJos chassis cla
 6. turn right: assume the starting position (`rotate`)
 
 ### Speed settings
-It is good practice to change the speed and acceleration for the chassis. Using a lower speed will increase the accuracy of your robot. But things could take some time. So having the robot accelerate to the preferred speed, allows for higher speeds. This is certainly the case for traveling. If a robot moves straight ahead over a longer distance high speeds are still accurate, if an acceleration is used.
+It is good practice to change the speed and acceleration for the chassis. Using a lower speed will increase the accuracy of your robot. But things could take some time. So having the robot accelerate to the preferred speed, allows for higher speeds. This is certainly the case for traveling. If a robot moves straight ahead over a longer distance high speeds yield accurate results, if an acceleration is used.
 
 **Tip:** you can read the maximum speed from the chassis, so you don't have to guess!
 
 ### Acceleration settings
-The lower the acceleration, the longer it takes to pick up speed. But lower values tend to be more accurate. Again, this is mostly true for rotations for the robot I have been using.
+The lower the acceleration, the longer it takes to pick up speed. But lower values tend to be more accurate. Again, this is mostly true for rotations for the robots I have been using.
 
 ### Conclusions
-Accuracy is quite good. But repeated experiments show that my _Trac3rbot_ is not entirely reliable. The tracks provide some friction which makes the moves not as accurate as I would like. A good idea is to repeat this experiment with another robot, using two powered wheels and a support wheel at the back. I've seen that the education set provides a nice turning wheel. The good news is that it is sold separately! So once I get myself one, I will repeat this experiment.
+Accuracy is quite good. But repeated experiments show that my _Track3rbot_ is not entirely reliable. The tracks provide some friction which makes the moves not as accurate as I would like. A good idea is to repeat this experiment with another robot, using two powered wheels and a support wheel at the back. I've seen that the education set provides a nice turning wheel. The good news is that it is sold separately! So once I get myself one, I will repeat this experiment.
 
 **Recommended values for speed:**
-- `travel`: between 10 and 20
-- `rotate`: between 30 and 60
-- `arc`: between 5 and 10
+- `travel`: between 10 and 20 (cm/s)
+- `rotate`: between 30 and 60 (degrees/s)
+- `arc`: between 5 and 10 (degrees/s) -> the greater the radius of the arc, the smaller the speed
 
 **Recommended values for acceleration:**
 - `travel`: between 5 and 15
