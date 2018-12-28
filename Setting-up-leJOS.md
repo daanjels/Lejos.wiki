@@ -16,10 +16,11 @@ Once that is done you need to set the path to your leJOS software package. You c
 
 ## Install leJOS on your EV3 brick
 You need an SD card to install the leJOS package on your EV3 brick. Make sure it is 1GB minimum and 32GB maximum. And follow these steps:
-1 format the card as FAT32
-2 write the sd500.img onto the disk (the sd500.img comes with the leJOS package)
-3 unzip lejosimage.zip into the root of the SD card
-4 copy the JRE from Oracle ejre-7u60-fcs-b19-linux-arm-sflt-headless-07_may_2014.tar in the same directory (http://java.com/legomindstorms)
-5 make sure the JRE ends with .tar otherwise it won't work, and don't extract it, the installer will extract it onto the brick.
+
+1. format the card as FAT32
+2. write the sd500.img onto the disk (the sd500.img comes with the leJOS package)
+3. unzip lejosimage.zip into the root of the SD card
+4. copy the JRE from Oracle ejre-7u60-fcs-b19-linux-arm-sflt-headless-07_may_2014.tar in the same directory (http://java.com/legomindstorms)
+5. make sure the JRE ends with .tar otherwise it won't work, and don't extract it, the installer will extract it onto the brick.
 
 You're all set!
