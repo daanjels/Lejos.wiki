@@ -10,6 +10,7 @@ Pilot
 - [Chassis basics](Chassis-experiment)
 - [Arcs and reading the pose](Arc-pose-experiment)
 - [Routeplanner](Routeplanner)
+- [Line follower](Line-follower)
 
 Humanoids
 ... to come
